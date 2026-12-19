@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vila Encantada de Natal · Ainda dá tempo de salvar o Natal</title>
+<meta name="description" content="Mais de 170 moldes para recortar, colar e montar uma vila natalina com seus filhos em uma única tarde. De R$ 47,90 por R$ 14,90.">
+
+<!-- Imagem de compartilhamento (WhatsApp, Facebook). Depois de hospedar, troque pelo endereço completo, ex.: https://seudominio.com.br/img/compartilhar.jpg -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ainda dá tempo de salvar o Natal">
+<meta property="og:description" content="Mais de 170 moldes para recortar, colar e montar em uma única tarde. De R$ 47,90 por R$ 14,90.">
+<meta property="og:image" content="img/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="preload" as="image" href="img/hero.webp">
+
+<style>
+:root{
+  --creme:#F8F3EA; --creme-2:#F1E8D8; --moldura:#EFE5D2; --fio:#E2D5BC; --ouro:#C9A86A; --ouro-claro:#E3C27E;
+  --vinho:#8B2332; --verde:#1E3B2F; --verde-2:#16302A; --texto:#4E4A43; --suave:#7A7266;
+  --serif:'Libre Caslon Text',Georgia,serif; --sans:Inter,system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--creme);color:var(--verde);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--verde)}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+.lb{font:600 12px/1.4 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:#8A6A3B;margin:0}
+.h2{font:700 clamp(28px,4vw,44px)/1.12 var(--serif);margin:0;color:var(--verde)}
+.h2 em{color:var(--vinho)}
+.p{font:400 18px/1.65 var(--sans);color:var(--texto);margin:0}
+.center{text-align:center;display:flex;flex-direction:column;align-items:center}
+section{padding:96px 0}
+
+/* Botão */
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:60px;padding:0 34px;border-radius:8px;background:var(--verde);color:#fff;font:700 14px/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;text-align:center;box-shadow:0 10px 24px rgba(30,59,47,.22);transition:background .15s, transform .15s}
+.cta:hover{background:var(--verde-2);transform:translateY(-1px)}
+.cta:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
+.cta--ouro{background:var(--ouro-claro);color:var(--verde)}
+.cta--ouro:hover{background:#D8B56C}
+
+/* Check */
+.ck{display:inline-flex;align-items:flex-start;gap:10px;font:500 15px/1.45 var(--sans);color:var(--texto)}
+.ck svg{flex-shrink:0;margin-top:3px}
+
+/* Faixa topo */
+.topo{background:var(--vinho);color:#fff;text-align:center;padding:10px 16px;font:700 12.5px/1.5 var(--sans);letter-spacing:.12em;text-transform:uppercase}
+.topo b{color:#F2C66D;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* Cabeçalho */
+.cab{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:20px;padding-bottom:20px}
+.logo{display:flex;flex-direction:column;gap:4px;text-decoration:none}
+.logo span:first-child{font:400 24px/1 var(--serif);color:var(--verde)}
+.logo span:last-child{font:600 10px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:#8A6A3B}
+.cab nav{display:flex;gap:28px}
+.cab nav a{font:500 14px var(--sans);text-decoration:none;color:var(--verde)}
+.cab nav a:hover{color:var(--vinho)}
+.fio{height:1px;background:var(--fio);border:0;margin:0}
+@media (max-width:640px){.cab nav{display:none}}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:48px;padding:56px 24px 64px}
+.hero h1{margin:0;font:700 clamp(38px,5vw,62px)/1.05 var(--serif);color:var(--vinho);letter-spacing:-.01em}
+.hero h1 span{display:block;margin-top:14px;font-weight:400;font-size:clamp(24px,2.8vw,36px);line-height:1.2;color:var(--verde)}
+.hero-txt{display:flex;flex-direction:column;gap:24px}
+.checks{display:flex;flex-wrap:wrap;gap:10px 24px}
+.nota{font-size:13px;line-height:1.5;color:var(--suave);margin:0}
+.moldura{background:var(--moldura);border-radius:28px;padding:12px;box-shadow:0 24px 48px rgba(90,70,40,.14)}
+.moldura img{border-radius:18px;width:100%}
+@media (max-width:880px){
+  .hero{grid-template-columns:1fr;gap:32px;padding-top:36px}
+  .hero .moldura{order:-1}
+}
+
+/* Faixa confiança */
+.conf{display:flex;flex-wrap:wrap;justify-content:space-around;gap:12px 28px;padding:20px 0;border-top:1px solid var(--fio);border-bottom:2px solid var(--ouro);font-size:14px;color:#3F3B35}
+.conf span{display:inline-flex;align-items:center;gap:8px}
+.conf span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--ouro)}
+
+/* Números */
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 20px;text-align:center;border-top:1px solid var(--fio);border-bottom:1px solid var(--fio);padding:40px 0;width:100%}
+.nums strong{display:block;font:700 clamp(40px,5vw,52px)/1 var(--serif);color:var(--vinho)}
+.nums span{display:block;font-size:15px;color:var(--texto);margin-top:10px}
+@media (max-width:720px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.foto-larga{border-radius:20px;width:100%;box-shadow:0 20px 40px rgba(90,70,40,.12)}
+
+/* Como funciona */
+.verde{background:var(--verde);color:#fff}
+.verde .h2{color:#fff}
+.passos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;text-align:center;width:100%}
+.passos div{display:flex;flex-direction:column;align-items:center;gap:10px}
+.passos i{font:italic 400 44px/1 var(--serif);color:var(--ouro-claro)}
+.passos b{font:700 22px var(--serif)}
+.passos span{font-size:16px;line-height:1.5;color:#CBDAD1}
+@media (max-width:720px){.passos{grid-template-columns:1fr}}
+
+/* Depoimentos */
+.depos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;width:100%}
+.depos img{border-radius:16px;background:#fff;box-shadow:0 10px 30px rgba(90,70,40,.10);width:100%}
+@media (max-width:820px){.depos{grid-template-columns:minmax(0,420px);justify-content:center}}
+
+/* Bônus */
+.bonus-sec{background:var(--creme-2)}
+.bonus{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:56px}
+.bonus + .bonus{margin-top:88px}
+.bonus--inv .moldura{order:2}
+.bonus-txt{display:flex;flex-direction:column;gap:20px}
+.selo{align-self:flex-start;background:var(--vinho);color:#fff;font:700 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;padding:9px 14px;border-radius:999px}
+.lista{display:flex;flex-direction:column;gap:12px;margin:0;padding:0;list-style:none}
+.valor{margin:0;font-size:15px;color:var(--suave)}
+.valor strong{color:var(--verde)}
+@media (max-width:880px){.bonus{grid-template-columns:1fr;gap:28px}.bonus--inv .moldura{order:0}}
+
+/* Oferta */
+.oferta{max-width:620px;margin:0 auto;padding:0 24px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:26px}
+.caixa{width:100%;background:#fff;border:1px solid var(--fio);border-radius:24px;padding:36px 28px;display:flex;flex-direction:column;align-items:center;gap:22px;box-shadow:0 24px 48px rgba(90,70,40,.10)}
+.caixa .lista{text-align:left;align-self:stretch}
+.de{font-size:17px;color:var(--suave)}
+.por{font:700 clamp(60px,10vw,80px)/1 var(--serif);color:var(--vinho)}
+.relogio{display:flex;gap:10px;justify-content:center}
+.relogio div{min-width:64px;padding:10px 8px;border-radius:10px;background:var(--creme);border:1px solid var(--fio)}
+.relogio b{display:block;font:700 26px/1 var(--serif);color:var(--verde);font-variant-numeric:tabular-nums}
+.relogio small{display:block;margin-top:4px;font:600 10px/1 var(--sans);letter-spacing:.12em;color:var(--suave)}
+.garantia{display:flex;gap:16px;align-items:center;text-align:left;border-top:1px solid var(--fio);padding-top:24px;width:100%}
+.garantia .sel7{width:64px;height:64px;border-radius:50%;border:1.5px solid var(--ouro);display:flex;flex-direction:column;align-items:center;justify-content:center;flex-shrink:0;font:700 22px/1 var(--serif);color:var(--verde)}
+.garantia .sel7 small{font:600 9px/1.4 var(--sans);letter-spacing:.12em}
+.garantia p{margin:0;font-size:15px;line-height:1.55;color:var(--texto)}
+
+/* FAQ */
+.faq{max-width:760px}
+.faq details{border-top:1px solid var(--fio);padding:20px 0}
+.faq details:last-child{border-bottom:1px solid var(--fio)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font:700 19px/1.35 var(--serif);color:var(--verde)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:400 26px/1 var(--sans);color:var(--vinho)}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:10px 0 0;font-size:16px;line-height:1.6;color:var(--texto)}
+
+footer{padding:28px 24px;text-align:center;font-size:13px;line-height:1.6;color:var(--suave)}
+footer a{color:var(--suave)}
+
+@media (max-width:640px){
+  section{padding:72px 0}
+  .p{font-size:17px}
+  .cta{width:100%;padding:0 20px}
+}
+</style>
+</head>
+<body>
+
+<!-- FAIXA DE URGÊNCIA -->
+<div class="topo" id="topo">Oferta especial a poucos dias do Natal<span data-fim-oculta> · termina em <b data-contador>--</b></span></div>
+
+<!-- CABEÇALHO -->
+<header class="w cab">
+  <a href="#" class="logo" aria-label="Vila Encantada, início"><span>Vila Encantada</span><span>Um Natal feito à mão</span></a>
+  <nav aria-label="Seções"><a href="#kit">O kit</a><a href="#bonus">Os bônus</a><a href="#oferta">Oferta</a></nav>
+</header>
+<div class="w"><hr class="fio"></div>
+
+<main>
+<!-- HERO -->
+<div class="w hero">
+  <div class="hero-txt">
+    <p class="lb">Coleção digital · 9 temas + 2 bônus</p>
+    <h1>Ainda dá tempo de salvar o Natal: <span>mais de 170 moldes para recortar, colar e montar <em>em uma única tarde.</em></span></h1>
+    <div class="checks">
+      <span class="ck"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#8B2332" stroke-width="2" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>Moldes prontos para imprimir</span>
+      <span class="ck"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#8B2332" stroke-width="2" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>Recorte, monte e decore</span>
+      <span class="ck"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#8B2332" stroke-width="2" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>Acesso imediato</span>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start">
+      <a href="#oferta" class="cta js-checkout">Quero montar minha vila natalina <span aria-hidden="true">→</span></a>
+      <p class="nota">De <s>R$ 47,90</s> por apenas <strong style="color:var(--verde)">R$ 14,90</strong> · Material digital: você imprime e monta em casa.</p>
+    </div>
+  </div>
+  <div class="moldura">
+    <img src="img/hero.webp" width="1408" height="752" alt="Caixa do kit Vila Natalina de papel com folhas de moldes de casinhas ao redor: imprima, recorte, monte" fetchpriority="high">
+  </div>
+</div>
+
+<div class="w">
+  <div class="conf"><span>+170 moldes natalinos</span><span>+40 construções</span><span>2 bônus inclusos</span><span>Garantia de 7 dias</span></div>
+</div>
+
+<!-- DOR → SOLUÇÃO -->
+<section>
+  <div class="w" style="max-width:760px;display:flex;flex-direction:column;gap:22px">
+    <p class="lb">O Natal está chegando</p>
+    <h2 class="h2">As férias começaram, a casa ainda não tem cara de Natal e as crianças só querem tela.</h2>
+    <p class="p">A Vila Encantada resolve as três coisas numa tarde só: tira as crianças do celular, vira a decoração da casa e deixa uma lembrança que vocês vão repetir todo ano.</p>
+  </div>
+</section>
+
+<!-- O QUE VEM -->
+<section id="kit" style="padding-top:0">
+  <div class="w center" style="max-width:1040px;gap:40px">
+    <div class="center" style="gap:14px">
+      <p class="lb">O que você recebe</p>
+      <h2 class="h2">Uma vila natalina completa, em papel</h2>
+    </div>
+    <div class="nums">
+      <div><strong>175</strong><span>folhas de moldes coloridos</span></div>
+      <div><strong>+40</strong><span>casinhas, lojas e palácios</span></div>
+      <div><strong>9</strong><span>temas, do Polo Norte a Belém</span></div>
+      <div><strong>+2</strong><span>bônus inclusos</span></div>
+    </div>
+    <img class="foto-larga" src="img/vila-montada.webp" width="1408" height="752" loading="lazy" alt="Vila natalina de papel montada sobre a mesa, com casinhas coloridas, árvores, ponte, lago e casinhas de Belém">
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section class="verde">
+  <div class="w center" style="max-width:1000px;gap:44px">
+    <h2 class="h2">Simples assim</h2>
+    <div class="passos">
+      <div><i>1</i><b>Imprima</b><span>Em casa ou na papelaria, em folha A4.</span></div>
+      <div><i>2</i><b>Recorte e cole</b><span>Cada folha mostra onde cortar e dobrar.</span></div>
+      <div><i>3</i><b>Monte a vila</b><span>E deixe a casa com cara de Natal.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section>
+  <div class="w center" style="max-width:1040px;gap:40px">
+    <div class="center" style="gap:14px">
+      <p class="lb">Depoimentos</p>
+      <h2 class="h2">Quem montou, aprovou</h2>
+    </div>
+    <div class="depos">
+      <img src="img/depoimento-1.webp" width="640" height="800" loading="lazy" alt="Avaliação 5 estrelas de Mara Cristina Bernardini: comprou para montar com a família, os detalhes das casinhas são lindos e a vila salvou o Natal deles.">
+      <img src="img/depoimento-2.webp" width="640" height="800" loading="lazy" alt="Avaliação 5 estrelas de Carlos Eduardo: a esposa pediu para dar uma chance e ficou ótimo.">
+      <img src="img/depoimento-3.webp" width="640" height="800" loading="lazy" alt="Avaliação 5 estrelas de Ju: as casinhas são lindas, foi tranquilo montar com a família e a vila ficou linda.">
+    </div>
+  </div>
+</section>
+
+<!-- BÔNUS -->
+<section id="bonus" class="bonus-sec">
+  <div class="w">
+    <div class="center" style="gap:14px;margin-bottom:64px">
+      <p class="lb">Comprando hoje</p>
+      <h2 class="h2">Você ainda leva <em>2 bônus</em> de presente</h2>
+    </div>
+
+    <div class="bonus">
+      <div class="moldura"><img src="img/bonus-cenarios.webp" width="1200" height="900" loading="lazy" alt="Bônus 1: caixa 5 Cenários Natalinos Prontos com fundos ilustrados de vilas nevadas, trenó do Papai Noel e lareira"></div>
+      <div class="bonus-txt">
+        <span class="selo">Bônus 1</span>
+        <h3 class="h2" style="font-size:clamp(26px,3.2vw,36px)">5 Cenários Natalinos Prontos</h3>
+        <p class="p">Fundos ilustrados para montar uma cena completa na estante ou na mesa.</p>
+        <ul class="lista">
+          <li class="ck"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#8B2332" stroke-width="2" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>5 paisagens de Natal para o fundo da vila</li>
+          <li class="ck"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#8B2332" stroke-width="2" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>Árvores, ruas e paisagismo para completar a cena</li>
+          <li class="ck"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#8B2332" stroke-width="2" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>Imprime em A4, em tamanho pequeno ou grande</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="bonus bonus--inv">
+      <div class="bonus-txt">
+        <span class="selo">Bônus 2</span>
+        <h3 class="h2" style="font-size:clamp(26px,3.2vw,36px)">Personagens Mágicos do Natal</h3>
+        <p class="p">50 miniaturas para imprimir e dar vida à sua vila.</p>
+        <ul class="lista">
+          <li class="ck"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#8B2332" stroke-width="2" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>Papai Noel, Mamãe Noel, renas e duendes</li>
+          <li class="ck"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#8B2332" stroke-width="2" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>Bonecos de neve, trenós e crianças</li>
+          <li class="ck"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#8B2332" stroke-width="2" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>Elementos da vila: placas, relógio, carrossel e mais</li>
+        </ul>
+      </div>
+      <div class="moldura"><img src="img/bonus-personagens.webp" width="1200" height="900" loading="lazy" alt="Bônus 2: caixa Personagens Mágicos do Natal com folhas de 50 miniaturas como Papai Noel, renas, boneco de neve e carrossel"></div>
+    </div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section id="oferta">
+  <div class="oferta">
+    <p class="lb" style="color:var(--vinho)">Oferta de Natal · só até 24/12</p>
+    <h2 class="h2">Vila Encantada de Natal + 2 bônus</h2>
+    <div class="caixa">
+      <ul class="lista">
+        <li class="ck"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#8B2332" stroke-width="2" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>Mais de 170 moldes em 9 temas</li>
+        <li class="ck"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#8B2332" stroke-width="2" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>Bônus 1: 5 Cenários Natalinos Prontos</li>
+        <li class="ck"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#8B2332" stroke-width="2" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>Bônus 2: Personagens Mágicos do Natal</li>
+      </ul>
+      <div class="center" style="gap:6px">
+        <span class="de">De <s>R$ 47,90</s> por</span>
+        <span class="por">R$ 14,90</span>
+        <span class="de" style="font-size:14px">pagamento único</span>
+      </div>
+      <div data-fim-oculta class="center" style="gap:10px">
+        <span class="lb" style="font-size:11px">A oferta termina em</span>
+        <div class="relogio" aria-live="off">
+          <div><b data-d>--</b><small>DIAS</small></div>
+          <div><b data-h>--</b><small>HORAS</small></div>
+          <div><b data-m>--</b><small>MIN</small></div>
+          <div><b data-s>--</b><small>SEG</small></div>
+        </div>
+      </div>
+      <a href="#oferta" class="cta js-checkout" style="width:100%">Sim, quero salvar meu Natal <span aria-hidden="true">→</span></a>
+      <p class="nota" style="margin-top:-8px">Pix ou cartão · Acesso imediato por e-mail</p>
+      <div class="garantia">
+        <div class="sel7">7<small>DIAS</small></div>
+        <p><strong style="color:var(--verde)">Garantia de 7 dias.</strong> Se não encantar sua família, devolvemos 100% do valor.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="padding-top:0">
+  <div class="w faq">
+    <h2 class="h2" style="margin-bottom:24px">Dúvidas rápidas</h2>
+    <details><summary>Vou receber algo em casa?</summary><p>Não. É um material digital em PDF, enviado no seu e-mail logo após a compra.</p></details>
+    <details><summary>Preciso imprimir tudo?</summary><p>Não. Imprima só as casinhas que quiser montar.</p></details>
+    <details><summary>Que papel usar?</summary><p>Sulfite funciona; papel mais grosso (160 a 220 g/m²) fica ainda melhor.</p></details>
+    <details><summary>Criança consegue montar?</summary><p>Sim, com um adulto por perto para ajudar no recorte.</p></details>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="verde">
+  <div class="w center" style="max-width:680px;gap:28px">
+    <h2 class="h2">Seus filhos vão lembrar desta tarde <em style="color:var(--ouro-claro)">por muitos Natais</em></h2>
+    <a href="#oferta" class="cta cta--ouro js-checkout">Quero a Vila Encantada <span aria-hidden="true">→</span></a>
+    <p style="margin:0;font-size:13px;letter-spacing:.08em;color:#CBDAD1">R$ 14,90 · Preço de Natal só até 24/12</p>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 Vila Encantada · Produto digital · Imagens ilustrativas</footer>
+
+<script>
+/* =========================================================
+   1) LINK DO CHECKOUT DA HOTMART
+   Cole aqui o link de pagamento do seu produto
+   (Hotmart > Produtos > seu produto > Links de divulgação > Página de pagamento).
+   Todos os botões de compra da página usam este link.
+   ========================================================= */
+const CHECKOUT_URL = 'https://pay.hotmart.com/SEU-CODIGO-AQUI';
+
+/* =========================================================
+   2) FIM DA OFERTA (horário de Brasília)
+   ========================================================= */
+const FIM_OFERTA = new Date('2026-12-24T23:59:59-03:00');
+
+/* Leva os parâmetros do anúncio (utm, src, sck...) junto para o checkout,
+   para a Hotmart registrar de onde veio cada venda. */
+(function () {
+  const params = window.location.search.slice(1);
+  const junta = CHECKOUT_URL.includes('?') ? '&' : '?';
+  const url = params ? CHECKOUT_URL + junta + params : CHECKOUT_URL;
+  document.querySelectorAll('.js-checkout').forEach(function (a) { a.href = url; });
+})();
+
+/* Contador regressivo real até FIM_OFERTA. */
+(function () {
+  const pad = function (n) { return String(n).padStart(2, '0'); };
+  const el = function (s) { return document.querySelector(s); };
+  function tick() {
+    let ms = FIM_OFERTA - new Date();
+    if (ms <= 0) {
+      document.querySelectorAll('[data-fim-oculta]').forEach(function (n) { n.hidden = true; });
+      return false;
+    }
+    const s = Math.floor(ms / 1000);
+    const d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60), sec = s % 60;
+    el('[data-contador]').textContent = (d > 0 ? d + 'd ' : '') + pad(h) + 'h ' + pad(m) + 'm ' + pad(sec) + 's';
+    el('[data-d]').textContent = pad(d); el('[data-h]').textContent = pad(h);
+    el('[data-m]').textContent = pad(m); el('[data-s]').textContent = pad(sec);
+    return true;
+  }
+  if (tick()) { const t = setInterval(function () { if (!tick()) clearInterval(t); }, 1000); }
+})();
+</script>
+</body>
+</html>
